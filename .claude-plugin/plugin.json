@@ -1,0 +1,27 @@
+{
+  "name": "involve-me",
+  "displayName": "involve.me",
+  "version": "1.0.0",
+  "description": "Save leads from your own website or app to the involve.me CRM with the headless CRM API, and manage contacts, funnels and responses from Claude.",
+  "author": {
+    "name": "stereosense GmbH",
+    "url": "https://www.involve.me"
+  },
+  "homepage": "https://www.involve.me",
+  "privacyPolicyUrl": "https://www.involve.me/privacy",
+  "license": "MIT",
+  "keywords": [
+    "lead capture",
+    "lead qualification",
+    "crm",
+    "contact management",
+    "headless CRM",
+    "API integration",
+    "quote calculator",
+    "assessment",
+    "product finder",
+    "funnel",
+    "templates",
+    "response analysis"
+  ]
+}

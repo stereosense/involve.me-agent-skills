@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "involve-me": {
+      "type": "http",
+      "url": "https://app.involve.me/mcp"
+    }
+  }
+}
