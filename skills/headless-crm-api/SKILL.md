@@ -1,9 +1,11 @@
 ---
 name: headless-crm-api
-description: Save leads from a self-hosted site, app, form, quiz, calculator, or funnel to involve.me CRM. Use for setup or troubleshooting.
+description: Save leads from your own website or app to the involve.me CRM with the headless CRM API, and manage contacts, funnels and responses with your AI assistant.
 ---
 
 # Save leads to involve.me CRM
+
+Use the connected involve.me MCP tools for contact, funnel and response management, following the server's instructions. For headless CRM API setup or troubleshooting, follow the steps below.
 
 1. Use `account_get_context` and `crm_config_get` as needed. If CRM access is denied, use known fields and explain what needs an owner or admin.
 2. Reuse the form's backend handler or add one, such as a serverless function for a static site. Provide code for the user's stack if you can't edit their project.
