@@ -1,7 +1,7 @@
 {
   "name": "involve-me",
   "displayName": "involve.me",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Save leads from your own website or app to the involve.me CRM with the headless CRM API, and manage contacts, funnels and responses from Claude.",
   "author": {
     "name": "stereosense GmbH",
